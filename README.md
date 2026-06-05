@@ -7,11 +7,3 @@
 1. 下载 [Releases](../../releases) 中的最新版本
 2. 解压到游戏的 `mods/CardRefreshMod/` 目录
 3. 启动游戏并启用 mod
-
-## 使用
-
-战斗结束后在卡牌选择界面点击"刷新卡牌"按钮即可。
-
-## 许可
-
-MIT License
