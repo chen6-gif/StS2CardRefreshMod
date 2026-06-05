@@ -1,0 +1,19 @@
+# Godot 构建输出
+.godot/
+pack/.godot/
+
+# C# 构建输出
+bin/
+obj/
+*.user
+*.suo
+
+# Visual Studio
+.vs/
+
+# 本地配置（每个人的游戏路径不同）
+local.props
+
+# 临时文件
+*.tmp
+*.log

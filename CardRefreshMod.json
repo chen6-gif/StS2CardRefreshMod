@@ -1,0 +1,11 @@
+{
+  "id": "CardRefreshMod",
+  "name": "Card Refresh Mod",
+  "author": "You",
+  "description": "Adds a refresh button to card reward screens",
+  "version": "0.1.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": true
+}
